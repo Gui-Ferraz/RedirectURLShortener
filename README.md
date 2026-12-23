@@ -1,6 +1,6 @@
 # URL Shortener with AWS
 
-This application provides a simple and eficient URL shortening service using **AWS Lambda**, **S3**, and **API Gateaway**. The service comprises two Lambda functions:
+This application provides a simple and eficient URL shortening service using **AWS Lambda**, **S3**, and **API Gateway**. The service comprises two Lambda functions:
 
 1. [URL Shortener](https://github.com/Gui-Ferraz/URLShortener):
     - Accepts a POST request with an expiration time and a URL.
@@ -12,7 +12,7 @@ This application provides a simple and eficient URL shortening service using **A
     - Checks if the UUID exists in the S3 bucket and verifies the expiration time.
     - If valid, redirects the users to the original URL associated with the UUID.
 
-The two Lambda functions are seamlessly linked using AWS API Gateaway, enabling easy interaction trhough RESTful APIs.
+The two Lambda functions are seamlessly linked using AWS API Gateway, enabling easy interaction trhough RESTful APIs.
 
 ## Features
 
@@ -49,7 +49,7 @@ The two Lambda functions are seamlessly linked using AWS API Gateaway, enabling 
 - Cloud services:
     - AWS Lambda
     - Amazon S3
-    - AWS API Gateaway
+    - AWS API Gateway
 
 ## Setup and Deployment
 
@@ -70,8 +70,8 @@ The two Lambda functions are seamlessly linked using AWS API Gateaway, enabling 
     - Create an S3 bucket to store URL mappings.
     - Remember to replace the S3 bucket name in `Main.java`.
 
-4. Set Up API Gateaway
-    - Create API Gateaway endpoints and link them to the respective Lambda functions.
+4. Set Up API Gateway
+    - Create API Gateway endpoints and link them to the respective Lambda functions.
 
 ## Usage 
 1. Use a tool like **Postman** or **curl** to send a POST request to shorten a URL.
